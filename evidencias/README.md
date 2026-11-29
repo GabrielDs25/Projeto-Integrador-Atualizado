@@ -1,6 +1,6 @@
 # Índice de evidências
 
-Liga cada afirmação do trabalho de pesquisa à evidência que a comprova (evidência 8 do enunciado).
+Liga cada confirmação e afirmação do trabalho de pesquisa à evidência que a comprova (evidência 8 do enunciado).
 
 | # | Evidência | Onde está | Como regerar |
 |---|---|---|---|
