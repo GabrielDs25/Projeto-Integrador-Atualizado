@@ -1,0 +1,94 @@
+{
+  "execucoes": [
+    {
+      "execucao": {
+        "id": 2,
+        "data_hora": "2026-11-29 01:13:44",
+        "modelo": "gemma3:4b",
+        "versao_prompt": "v1",
+        "modelo_juiz": "qwen2.5:7b",
+        "split": "teste"
+      },
+      "metricas": {
+        "total": 70,
+        "taxa_acerto_juiz": 91.43,
+        "taxa_acerto_baseline": 94.29,
+        "taxa_acerto_humano": null,
+        "avaliados_humano": 0,
+        "tempo_medio": 11.464,
+        "tempo_total": 2925.24,
+        "media_tokens": 114.47,
+        "tokens_total": 28933,
+        "erros": 0
+      }
+    },
+    {
+      "execucao": {
+        "id": 3,
+        "data_hora": "2026-11-29 02:02:33",
+        "modelo": "llama3.2:3b",
+        "versao_prompt": "v1",
+        "modelo_juiz": "qwen2.5:7b",
+        "split": "teste"
+      },
+      "metricas": {
+        "total": 70,
+        "taxa_acerto_juiz": 78.26,
+        "taxa_acerto_baseline": 81.43,
+        "taxa_acerto_humano": null,
+        "avaliados_humano": 0,
+        "tempo_medio": 5.393,
+        "tempo_total": 2313.02,
+        "media_tokens": 120.96,
+        "tokens_total": 27896,
+        "erros": 1
+      }
+    },
+    {
+      "execucao": {
+        "id": 4,
+        "data_hora": "2026-11-29 02:42:04",
+        "modelo": "qwen2.5:3b",
+        "versao_prompt": "v1",
+        "modelo_juiz": "qwen2.5:7b",
+        "split": "teste"
+      },
+      "metricas": {
+        "total": 70,
+        "taxa_acerto_juiz": 80.0,
+        "taxa_acerto_baseline": 84.29,
+        "taxa_acerto_humano": null,
+        "avaliados_humano": 0,
+        "tempo_medio": 3.705,
+        "tempo_total": 1811.66,
+        "media_tokens": 97.74,
+        "tokens_total": 25645,
+        "erros": 0
+      }
+    }
+  ],
+  "concordancia": {
+    "juiz_x_humano": {
+      "n": 0,
+      "acordo_percentual": null,
+      "kappa": null,
+      "matriz": {
+        "verdadeiro_positivo": 0,
+        "verdadeiro_negativo": 0,
+        "falso_positivo": 0,
+        "falso_negativo": 0
+      }
+    },
+    "baseline_x_humano": {
+      "n": 0,
+      "acordo_percentual": null,
+      "kappa": null,
+      "matriz": {
+        "verdadeiro_positivo": 0,
+        "verdadeiro_negativo": 0,
+        "falso_positivo": 0,
+        "falso_negativo": 0
+      }
+    }
+  }
+}
