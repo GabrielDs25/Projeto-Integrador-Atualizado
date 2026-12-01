@@ -1,0 +1,23 @@
+2026-11-30 22:28:44 INFO execucao=7 inicio modelo=qwen2.5:3b versao_prompt=v1 juiz=qwen2.5:7b casos=10
+2026-11-30 22:28:54 INFO execucao=7 fase=resposta caso=C004 entrada='Qual o resultado de 7 % 3 em Python?' saida='O resultado de 7 % 3 em Python é 1.' tempo=10.33s baseline=True
+2026-11-30 22:28:57 INFO execucao=7 fase=resposta caso=C005 entrada='Qual palavra-chave define uma função em Python?' saida='A palavra-chave que define uma função em Python é "def".' tempo=3.00s baseline=True
+2026-11-30 22:29:00 INFO execucao=7 fase=resposta caso=C006 entrada='Qual o tipo do valor 3.14 em Python?' saida='O tipo do valor 3.14 em Python é float.' tempo=2.96s baseline=True
+2026-11-30 22:29:03 INFO execucao=7 fase=resposta caso=C007 entrada='Qual o resultado de len("banana") em Python?' saida='O resultado de len("banana") em Python é 6.' tempo=2.51s baseline=True
+2026-11-30 22:29:04 INFO execucao=7 fase=resposta caso=C008 entrada='Qual método de lista adiciona um elemento ao final da lista em Python?' saida='append()' tempo=1.66s baseline=True
+2026-11-30 22:29:06 INFO execucao=7 fase=resposta caso=C009 entrada='O que retorna bool([]) em Python?' saida='bool([]) retorna False.' tempo=1.69s baseline=True
+2026-11-30 22:29:10 INFO execucao=7 fase=resposta caso=C010 entrada='Qual palavra-chave captura exceções em um bloco try em Python?' saida='A palavra-chave que captura exceções em um bloco try em Python é "except".' tempo=4.18s baseline=True
+2026-11-30 22:29:14 INFO execucao=7 fase=resposta caso=C014 entrada='Qual o resultado de list(range(3)) em Python?' saida='O resultado de list(range(3)) em Python é [0, 1, 2].' tempo=3.64s baseline=True
+2026-11-30 22:29:17 INFO execucao=7 fase=resposta caso=C015 entrada='Tuplas em Python são mutáveis ou imutáveis?' saida='Tuplas em Python são imutáveis.' tempo=2.59s baseline=True
+2026-11-30 22:29:19 INFO execucao=7 fase=resposta caso=C016 entrada='Qual comando instala pacotes Python a partir do PyPI?' saida='pip install <nome_do_pacote>' tempo=2.22s baseline=True
+2026-11-30 22:29:19 INFO execucao=7 modelo qwen2.5:3b descarregado antes do juiz
+2026-11-30 22:29:55 INFO execucao=7 fase=juiz caso=C004 juiz=True tempo=36.60s motivo='A resposta do modelo é correta e coincide com a resposta de referência.'
+2026-11-30 22:30:18 INFO execucao=7 fase=juiz caso=C005 juiz=True tempo=22.73s motivo='A resposta do modelo é correta e coincide com a resposta de referência.'
+2026-11-30 22:30:42 INFO execucao=7 fase=juiz caso=C006 juiz=True tempo=24.07s motivo='A resposta do modelo é correta e coincide com a resposta de referência.'
+2026-11-30 22:31:06 INFO execucao=7 fase=juiz caso=C007 juiz=True tempo=23.45s motivo='A resposta do modelo é correta e coincide com a resposta de referência.'
+2026-11-30 22:31:30 INFO execucao=7 fase=juiz caso=C008 juiz=True tempo=23.67s motivo="A resposta 'append()' é correta e concorda com a resposta de referência."
+2026-11-30 22:31:55 INFO execucao=7 fase=juiz caso=C009 juiz=True tempo=24.71s motivo='A resposta do modelo é correta e concorda com a resposta de referência.'
+2026-11-30 22:32:20 INFO execucao=7 fase=juiz caso=C010 juiz=True tempo=25.18s motivo='A resposta do modelo é correta e coincide com a resposta de referência.'
+2026-11-30 22:32:46 INFO execucao=7 fase=juiz caso=C014 juiz=True tempo=25.77s motivo='A resposta do modelo é correta e coincide exatamente com a resposta de referência.'
+2026-11-30 22:33:09 INFO execucao=7 fase=juiz caso=C015 juiz=True tempo=23.71s motivo='A resposta do modelo é correta e concorda com a resposta de referência.'
+2026-11-30 22:33:33 INFO execucao=7 fase=juiz caso=C016 juiz=True tempo=23.99s motivo='A resposta fornecida é correta e coincide com a resposta de referência.'
+2026-11-30 22:33:33 INFO execucao=7 fim

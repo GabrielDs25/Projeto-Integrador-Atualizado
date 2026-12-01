@@ -2,9 +2,9 @@
   "execucoes": [
     {
       "execucao": {
-        "id": 6,
-        "data_hora": "2026-12-01 01:17:32",
-        "modelo": "llama3.2:3b",
+        "id": 7,
+        "data_hora": "2026-12-01 01:28:44",
+        "modelo": "qwen2.5:3b",
         "versao_prompt": "v1",
         "modelo_juiz": "qwen2.5:7b",
         "split": "teste"
@@ -15,10 +15,10 @@
         "taxa_acerto_baseline": 100.0,
         "taxa_acerto_humano": 100.0,
         "avaliados_humano": 10,
-        "tempo_medio": 4.938,
-        "tempo_total": 319.08,
-        "media_tokens": 109.6,
-        "tokens_total": 3788,
+        "tempo_medio": 3.48,
+        "tempo_total": 288.68,
+        "media_tokens": 88.6,
+        "tokens_total": 3440,
         "erros": 0
       }
     }
